@@ -70,7 +70,7 @@ const ScheduleGrid = () => {
   const [activeTab, setActiveTab] = useState("personal");
 
   return (
-    <section id="horarios" className="py-20 px-4 bg-gradient-to-b from-maisvida-dark via-black to-maisvida-dark relative">
+    <section id="about" className="py-20 px-4 bg-gradient-to-b from-maisvida-dark via-black to-maisvida-dark relative">
       <div className="container mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

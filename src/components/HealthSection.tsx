@@ -10,7 +10,7 @@ const exams = [
 
 const HealthSection = () => {
   return (
-    <section className="py-20 px-4 bg-gradient-to-b from-black to-maisvida-dark relative overflow-hidden">
+    <section id="plans" className="py-20 px-4 bg-gradient-to-b from-black to-maisvida-dark relative overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-gradient-to-b from-black/90 via-black/80 to-maisvida-dark z-10" />

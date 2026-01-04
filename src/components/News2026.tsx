@@ -13,7 +13,7 @@ const newsItems = [
 
 const News2026 = () => {
   return (
-    <section className="py-20 px-4 bg-gradient-to-b from-black via-maisvida-dark to-black relative overflow-hidden">
+    <section id="about" className="py-20 px-4 bg-gradient-to-b from-black via-maisvida-dark to-black relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-10 left-10 w-72 h-72 bg-maisvida-green rounded-full blur-[120px]" />
