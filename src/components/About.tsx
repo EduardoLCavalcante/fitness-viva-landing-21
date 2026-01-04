@@ -75,7 +75,19 @@ const About = () => {
           </div>
         </div>
         
-        {/* Novas seções: Novas Turmas e Novos Equipamentos */}
+        {/*
+          Bloco desativado: "Novas seções" (Novas Turmas e Novos Equipamentos)
+          - Mantido aqui para referência futura e para facilitar reativação rápida.
+          - Este bloco contém cards com novidades (Novo sistema, Novos planos,
+            Novos equipamentos, Novas aulas, Novos eventos) e um sub-bloco de
+            "Novos Equipamentos" que já estava protegido por uma checagem falsa.
+          - Estratégia de desativação: usamos `{false && (...)}` abaixo para que o
+            JSX continue válido (comentários internos permanecem intactos) e o
+            conteúdo não seja renderizado.
+          - Para reativar: remova `false && (` antes do bloco e o fechamento `)` e
+            a chave `}` imediatamente após o bloco para que o JSX volte a renderizar.
+        */}
+        {false && (
         <div className="mt-20">
           <h3 className="text-3xl font-bold text-center mb-12">
             SEMPRE TRAZENDO 
@@ -159,7 +171,6 @@ const About = () => {
             {/* Novos Equipamentos (desativado temporariamente) */}
             {/*
               Desativado usando uma checagem falsa para manter o JSX no código sem renderizar.
-              Para reativar, remova '{false && (' antes do bloco e ')}' após o bloco.
             */}
             {false && (
             <div className="bg-maisvida-dark rounded-lg overflow-hidden animate-on-scroll shadow-lg border border-maisvida-green/20">
@@ -187,6 +198,7 @@ const About = () => {
             
           </div>
         </div>
+        )}
       </div>
     </section>
   );
