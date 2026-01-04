@@ -1,6 +1,6 @@
 
 import { useState, useEffect, useRef } from 'react';
-import { Dumbbell, Activity, CalendarDays, Smartphone, Phone, Info } from 'lucide-react';
+import { Dumbbell, Activity, CalendarDays, Smartphone, Phone, Info, Clock, Handshake } from 'lucide-react';
 
 
 const Navbar = () => {
@@ -66,6 +66,7 @@ const Navbar = () => {
           <Info className={`${pcView} h-5 w-5`} />
         </button>
       </li>
+ 
       <li>
         <button
           onClick={() => scrollToSection("plans")}
@@ -74,6 +75,16 @@ const Navbar = () => {
         >
           <Activity className={`${pcView} h-5 w-5`} />
         </button>
+      </li>
+        <li>
+        <button
+          onClick={() => scrollToSection("parceiros")}
+          className={`p-2 rounded-full transition-all ${activeSection === "parceiros" ? "bg-primary text-black" : "text-white hover:bg-primary/20"}`}
+          aria-label="Parceiros"
+        >
+          <Handshake className={`${pcView} h-5 w-5`} />
+        </button>
+        
       </li>
       <li>
         <button
