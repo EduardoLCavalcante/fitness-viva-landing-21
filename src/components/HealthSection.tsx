@@ -57,14 +57,14 @@ const HealthSection = () => {
             ))}
           </div>
 
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.4 }}
             className="mt-10 bg-gradient-to-r from-maisvida-green/20 to-green-500/20 border border-maisvida-green/30 rounded-2xl p-6 md:p-8"
           >
-            <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+            {/* <div className="flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="text-center md:text-left">
                 <h3 className="text-xl md:text-2xl font-bold text-white mb-2">
                   Cuide da sua saúde com a MaisVida
@@ -82,8 +82,8 @@ const HealthSection = () => {
                 <MessageCircle className="w-5 h-5" />
                 Fale no WhatsApp
               </a>
-            </div>
-          </motion.div>
+            </div> 
+          </motion.div>*/}
         </div>
       </div>
     </section>
