@@ -10,23 +10,23 @@ import { useEffect, useState } from "react";
 const gymSectors = [
   {
     id: 1,
-    src: "/lovable-uploads/80063009-e50d-4b91-b035-6ee1ab313805.png",
-    title: "FUNCIONAL",
+    src: "/Funcional1.jpeg",
+    title: "FUNCIONAL e CARDIO",
     description: "Espaço dedicado ao treinamento funcional com equipamentos modernos para desenvolver força, mobilidade e resistência.",
     color: "text-blue-400"
   },
   {
     id: 2,
-    src: "/lovable-uploads/6bda925c-886d-41b5-b03e-447697d06a5d.png",
+    src: "/Kids1.jpeg",
     title: "KIDS",
     description: "Área especial para crianças com piso emborrachado colorido, proporcionando um ambiente seguro e divertido.",
     color: "text-yellow-400"
   },
   {
     id: 3,
-    src: "/lovable-uploads/dd62cbe6-dcb3-44ef-9d3d-4f7bc320e651.png",
-    title: "CARDIO",
-    description: "Zona cardiovascular completa com esteiras, bikes e equipamentos de última geração para treinos aeróbicos.",
+    src: "/Kids2.jpeg",
+    title: "KIDS",
+    description: "Área especial para crianças com piso emborrachado colorido, proporcionando um ambiente seguro e divertido.",
     color: "text-red-400"
   },
   {
@@ -35,7 +35,14 @@ const gymSectors = [
     title: "MUSCULAÇÃO",
     description: "Área principal de musculação com equipamentos profissionais para hipertrofia e fortalecimento muscular.",
     color: "text-maisvida-green"
-  }
+  },
+    {
+    id: 5,
+    src: "/Funcional2.jpeg",
+    title: "FUNCIONAL e CARDIO",
+    description: "Área principal de musculação com equipamentos profissionais para hipertrofia e fortalecimento muscular.",
+    color: "text-maisvida-green"
+  },
 ];
 
 const GallerySection = () => {
@@ -117,7 +124,7 @@ const GallerySection = () => {
                       {/* Content */}
                       <div className="absolute inset-0 flex flex-col justify-center items-center text-center p-6">
                         <h3
-                          className={`text-4xl font-bold mb-4 ${sector.color} transition-transform duration-300
+                          className={`text-4xl font-bold mb-4 ${sector.color} group-hover:scale-110 transition-transform duration-300
                           ${
                             isMobile
                               ? isActive && "scale-110"
@@ -127,6 +134,7 @@ const GallerySection = () => {
                         >
                           
                         </h3>
+                        {sector.title}
                         <p
                           className={`text-white text-lg max-w-md transition-all duration-500 transform
                           ${
