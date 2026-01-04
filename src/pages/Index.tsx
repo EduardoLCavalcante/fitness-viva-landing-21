@@ -46,8 +46,8 @@ const Index = () => {
       <Navbar />
       <div className="bg-gradient-to-b from-black via-maisvida-dark to-black">
         <Hero />
-        <News2026 />
         <About />
+        <News2026 />
         <GallerySection />
         <Plans />
         <DailyWeeklyRates />
