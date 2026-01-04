@@ -137,43 +137,6 @@ const Contact = () => {
                 </div>
               </div>
             </div>
-            
-            <div className="bg-maisvida-dark p-8 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
-              <h3 className="text-2xl font-bold mb-6">Horário de Funcionamento</h3>
-              
-              {isLoading ? (
-                <div className="flex justify-center">
-                  <p className="text-gray-400">Carregando horários...</p>
-                </div>
-              ) : (
-                <div className="space-y-6">
-                  {Object.entries(hours).map(([type, typeHours]) => (
-                    <div key={type} className="space-y-3">
-                      <h4 className="font-semibold text-center text-maisvida-green">{type == "Semana"? "Segunda - Sexta": type}</h4>
-                      <div className="flex justify-center">
-                        <ul className="text-center">
-                          {typeHours.map((hour) => (
-                            <li key={hour.id} className="text-gray-200 flex items-center justify-center gap-2">
-                              <Clock size={14} className="text-gray-400"/>
-                              <span className="font-semibold">{type == "Semana"? "":hour.day_of_week}</span>
-                                {hour.opening_time === "Fechado" ? (
-                              <span>Fechado</span>
-                            ) : (
-                              <span>{hour.opening_time} - {hour.closing_time}</span>
-                            )}
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    </div>
-                  ))}
-                  
-                  {Object.keys(hours).length === 0 && (
-                    <p className="text-center text-gray-400">Informações de horário não disponíveis no momento.</p>
-                  )}
-                </div>
-              )}
-            </div>
           </div>
           
           <div className="lg:col-span-2 grid grid-cols-1 gap-8">
