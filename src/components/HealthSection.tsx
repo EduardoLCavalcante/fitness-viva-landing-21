@@ -28,7 +28,7 @@ const HealthSection = () => {
             ❤️ SAÚDE E BEM-ESTAR
           </span>
           <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
-            Fique em Dia com sua <span className="text-maisvida-red">Saúde</span>
+            Fique em Dia com sua <span className="text-maisvida-green">Saúde</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
             Exames periódicos recomendados pela academia para acompanhar sua evolução
@@ -47,7 +47,7 @@ const HealthSection = () => {
                 className="group bg-gradient-to-br from-gray-900/90 to-gray-900/50 border border-gray-800 hover:border-green-500/50 rounded-2xl p-6 transition-all duration-300 hover:shadow-xl hover:shadow-green-500/10"
               >
                 <div className="flex flex-col items-center text-center">
-                  <div className="w-16 h-16 bg-gradient-to-br from-green-500/20 to-maisvida-red/20 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                  <div className="w-16 h-16 bg-gradient-to-br from-green-500/20 to-maisvida-green/20 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                     <exam.icon className="w-8 h-8 text-green-400" />
                   </div>
                   <h3 className="text-lg font-bold text-white mb-2">{exam.title}</h3>
@@ -62,7 +62,7 @@ const HealthSection = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="mt-10 bg-gradient-to-r from-maisvida-red/20 to-orange-500/20 border border-maisvida-red/30 rounded-2xl p-6 md:p-8"
+            className="mt-10 bg-gradient-to-r from-maisvida-green/20 to-green-500/20 border border-maisvida-green/30 rounded-2xl p-6 md:p-8"
           >
             <div className="flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="text-center md:text-left">
@@ -77,7 +77,7 @@ const HealthSection = () => {
                 href="https://wa.me/5538999290681"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 bg-maisvida-red hover:bg-maisvida-red/90 text-white font-bold py-4 px-6 rounded-full transition-all duration-300 hover:scale-105 whitespace-nowrap shadow-lg shadow-maisvida-red/30"
+                className="flex items-center gap-2 bg-maisvida-green hover:bg-maisvida-green/90 text-white font-bold py-4 px-6 rounded-full transition-all duration-300 hover:scale-105 whitespace-nowrap shadow-lg shadow-maisvida-green/30"
               >
                 <MessageCircle className="w-5 h-5" />
                 Fale no WhatsApp

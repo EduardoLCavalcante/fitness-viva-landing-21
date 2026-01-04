@@ -16,8 +16,8 @@ const News2026 = () => {
     <section className="py-20 px-4 bg-gradient-to-b from-black via-maisvida-dark to-black relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 opacity-10">
-        <div className="absolute top-10 left-10 w-72 h-72 bg-maisvida-red rounded-full blur-[120px]" />
-        <div className="absolute bottom-10 right-10 w-72 h-72 bg-maisvida-red rounded-full blur-[120px]" />
+        <div className="absolute top-10 left-10 w-72 h-72 bg-maisvida-green rounded-full blur-[120px]" />
+        <div className="absolute bottom-10 right-10 w-72 h-72 bg-maisvida-green rounded-full blur-[120px]" />
       </div>
 
       <div className="container mx-auto relative z-10">
@@ -28,11 +28,11 @@ const News2026 = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <span className="inline-block px-4 py-2 bg-maisvida-red/20 border border-maisvida-red/30 rounded-full text-maisvida-red text-sm font-semibold mb-4">
+          <span className="inline-block px-4 py-2 bg-maisvida-green/20 border border-maisvida-green/30 rounded-full text-maisvida-green text-sm font-semibold mb-4">
             🎉 NOVIDADES 2026
           </span>
           <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
-            O Futuro da <span className="text-maisvida-red">MaisVida</span> Chegou
+            O Futuro da <span className="text-maisvida-green">MaisVida</span> Chegou
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
             Estamos evoluindo para oferecer a melhor experiência fitness para você
@@ -47,11 +47,11 @@ const News2026 = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="group relative bg-gradient-to-br from-gray-900/80 to-gray-900/40 border border-gray-800 hover:border-maisvida-red/50 rounded-2xl p-6 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-maisvida-red/10"
+              className="group relative bg-gradient-to-br from-gray-900/80 to-gray-900/40 border border-gray-800 hover:border-maisvida-green/50 rounded-2xl p-6 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-maisvida-green/10"
             >
               <div className="flex flex-col items-center text-center">
-                <div className="w-14 h-14 bg-maisvida-red/20 rounded-xl flex items-center justify-center mb-4 group-hover:bg-maisvida-red/30 transition-colors">
-                  <item.icon className="w-7 h-7 text-maisvida-red" />
+                <div className="w-14 h-14 bg-maisvida-green/20 rounded-xl flex items-center justify-center mb-4 group-hover:bg-maisvida-green/30 transition-colors">
+                  <item.icon className="w-7 h-7 text-maisvida-green" />
                 </div>
                 <h3 className="text-lg font-bold text-white mb-2">{item.title}</h3>
                 <p className="text-gray-400 text-sm">{item.description}</p>
@@ -71,7 +71,7 @@ const News2026 = () => {
             href="https://wa.me/5538999290681"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-maisvida-red hover:bg-maisvida-red/90 text-white font-bold py-4 px-8 rounded-full transition-all duration-300 hover:scale-105 shadow-lg shadow-maisvida-red/30"
+            className="inline-flex items-center gap-2 bg-maisvida-green hover:bg-maisvida-green/90 text-white font-bold py-4 px-8 rounded-full transition-all duration-300 hover:scale-105 shadow-lg shadow-maisvida-green/30"
           >
             Matricule-se Já
           </a>

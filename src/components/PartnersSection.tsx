@@ -11,7 +11,7 @@ const PartnersSection = () => {
     <section id="parceiros" className="py-20 px-4 bg-gradient-to-b from-black via-maisvida-dark to-black relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-maisvida-red rounded-full blur-3xl" />
+        <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-maisvida-green rounded-full blur-3xl" />
         <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-green-500 rounded-full blur-3xl" />
       </div>
 
@@ -23,11 +23,11 @@ const PartnersSection = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <span className="inline-block px-4 py-2 bg-maisvida-red/20 border border-maisvida-red/30 rounded-full text-maisvida-red text-sm font-semibold mb-4">
+          <span className="inline-block px-4 py-2 bg-maisvida-green/20 border border-maisvida-green/30 rounded-full text-maisvida-green text-sm font-semibold mb-4">
             🤝 PARCEIROS
           </span>
           <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
-            Nossos <span className="text-maisvida-red">Parceiros</span>
+            Nossos <span className="text-maisvida-green">Parceiros</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
             Empresas que confiam e apoiam a MaisVida Academia
@@ -44,8 +44,8 @@ const PartnersSection = () => {
             className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8"
           >
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-12 h-12 bg-maisvida-red/20 rounded-xl flex items-center justify-center">
-                <Handshake className="w-6 h-6 text-maisvida-red" />
+              <div className="w-12 h-12 bg-maisvida-green/20 rounded-xl flex items-center justify-center">
+                <Handshake className="w-6 h-6 text-maisvida-green" />
               </div>
               <h3 className="text-xl font-bold text-white">Parceiros Oficiais</h3>
             </div>
@@ -106,7 +106,7 @@ const PartnersSection = () => {
                   <defs>
                     <linearGradient id="heartbeat" x1="0%" y1="0%" x2="100%" y2="0%">
                       <stop offset="0%" stopColor="#22c55e" />
-                      <stop offset="50%" stopColor="#ef4444" />
+                      <stop offset="50%" stopColor="#22c55e" />
                       <stop offset="100%" stopColor="#22c55e" />
                     </linearGradient>
                   </defs>
@@ -120,7 +120,7 @@ const PartnersSection = () => {
                 </svg>
               </div>
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-10">
-                <Heart className="w-48 h-48 text-maisvida-red" fill="currentColor" />
+                <Heart className="w-48 h-48 text-maisvida-green" fill="currentColor" />
               </div>
             </div>
 
@@ -130,7 +130,7 @@ const PartnersSection = () => {
                 transition={{ duration: 2, repeat: Infinity }}
                 className="mb-6"
               >
-                <div className="w-20 h-20 bg-gradient-to-br from-green-500 to-maisvida-red rounded-full flex items-center justify-center">
+                <div className="w-20 h-20 bg-gradient-to-br from-green-500 to-maisvida-green rounded-full flex items-center justify-center">
                   <Heart className="w-10 h-10 text-white" fill="currentColor" />
                 </div>
               </motion.div>
@@ -146,7 +146,7 @@ const PartnersSection = () => {
                 href="https://wa.me/5538999290681?text=Olá! Tenho interesse em ser parceiro da MaisVida Academia."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-maisvida-red hover:bg-maisvida-red/90 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 hover:scale-105"
+                className="inline-flex items-center gap-2 bg-maisvida-green hover:bg-maisvida-green/90 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 hover:scale-105"
               >
                 <MessageCircle className="w-5 h-5" />
                 Seja um Parceiro

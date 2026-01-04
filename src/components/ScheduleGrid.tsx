@@ -54,8 +54,8 @@ const funcionalSchedule = [
     days: "Terça e Quinta",
     time: "20:30 às 21:00",
     personal: "Personal Diego",
-    color: "from-maisvida-red/20 to-maisvida-red/5",
-    borderColor: "border-maisvida-red/40",
+    color: "from-maisvida-green/20 to-maisvida-green/5",
+    borderColor: "border-maisvida-green/40",
   },
   {
     days: "Segunda, Quarta e Sexta",
@@ -79,11 +79,11 @@ const ScheduleGrid = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <span className="inline-block px-4 py-2 bg-maisvida-red/20 border border-maisvida-red/30 rounded-full text-maisvida-red text-sm font-semibold mb-4">
+          <span className="inline-block px-4 py-2 bg-maisvida-green/20 border border-maisvida-green/30 rounded-full text-maisvida-green text-sm font-semibold mb-4">
             📅 HORÁRIOS
           </span>
           <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
-            Grade de <span className="text-maisvida-red">Horários</span>
+            Grade de <span className="text-maisvida-green">Horários</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
             Confira os horários dos nossos personais e turmas de treinamento
@@ -94,14 +94,14 @@ const ScheduleGrid = () => {
           <TabsList className="grid w-full grid-cols-2 mb-8 bg-black/50 border border-white/10 p-1 rounded-xl">
             <TabsTrigger
               value="personal"
-              className="data-[state=active]:bg-maisvida-red data-[state=active]:text-white text-gray-400 rounded-lg py-3 font-semibold transition-all"
+              className="data-[state=active]:bg-maisvida-green data-[state=active]:text-white text-gray-400 rounded-lg py-3 font-semibold transition-all"
             >
               <User className="w-4 h-4 mr-2" />
               Personais
             </TabsTrigger>
             <TabsTrigger
               value="funcional"
-              className="data-[state=active]:bg-maisvida-red data-[state=active]:text-white text-gray-400 rounded-lg py-3 font-semibold transition-all"
+              className="data-[state=active]:bg-maisvida-green data-[state=active]:text-white text-gray-400 rounded-lg py-3 font-semibold transition-all"
             >
               <Clock className="w-4 h-4 mr-2" />
               Funcional / Circuito
@@ -111,8 +111,8 @@ const ScheduleGrid = () => {
           <TabsContent value="personal" className="space-y-8">
             {/* Weekday Schedule */}
             <div>
-              <h3 className="text-xl font-bold text-white mb-6 flex items-center gap-2">
-                <Calendar className="w-5 h-5 text-maisvida-red" />
+            <h3 className="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                <Calendar className="w-5 h-5 text-maisvida-green" />
                 Segunda a Sexta
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -140,7 +140,7 @@ const ScheduleGrid = () => {
                             <span className="text-white font-bold text-sm">{slot.time}</span>
                           </div>
                           <div className="flex items-center gap-2">
-                            <User className="w-4 h-4 text-maisvida-red" />
+                            <User className="w-4 h-4 text-maisvida-green" />
                             <span className="text-white text-sm">{slot.personal}</span>
                           </div>
                         </div>
@@ -179,7 +179,7 @@ const ScheduleGrid = () => {
                       <span className="text-white font-bold">{personalSchedule.saturday.slots[0].time}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <User className="w-4 h-4 text-maisvida-red" />
+                      <User className="w-4 h-4 text-maisvida-green" />
                       <span className="text-white">{personalSchedule.saturday.slots[0].personal}</span>
                     </div>
                   </div>
@@ -201,8 +201,8 @@ const ScheduleGrid = () => {
                 >
                   <div className="flex flex-col h-full">
                     <div className="flex items-center gap-3 mb-4">
-                      <div className="w-12 h-12 bg-maisvida-red/20 rounded-xl flex items-center justify-center">
-                        <Clock className="w-6 h-6 text-maisvida-red" />
+                      <div className="w-12 h-12 bg-maisvida-green/20 rounded-xl flex items-center justify-center">
+                        <Clock className="w-6 h-6 text-maisvida-green" />
                       </div>
                       <div>
                         <h3 className="text-xl font-bold text-white">{schedule.days}</h3>
@@ -218,7 +218,7 @@ const ScheduleGrid = () => {
                       </div>
 
                       <div className="flex items-center gap-3 bg-black/30 rounded-xl p-4">
-                        <User className="w-5 h-5 text-maisvida-red" />
+                        <User className="w-5 h-5 text-maisvida-green" />
                         <span className="text-white font-medium">{schedule.personal}</span>
                       </div>
                     </div>
@@ -240,7 +240,7 @@ const ScheduleGrid = () => {
             href="https://wa.me/5538999290681"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-transparent border-2 border-maisvida-red text-maisvida-red hover:bg-maisvida-red hover:text-white font-bold py-3 px-6 rounded-full transition-all duration-300"
+            className="inline-flex items-center gap-2 bg-transparent border-2 border-maisvida-green text-maisvida-green hover:bg-maisvida-green hover:text-white font-bold py-3 px-6 rounded-full transition-all duration-300"
           >
             Agende sua Aula Experimental
           </a>
