@@ -1,4 +1,3 @@
-
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
@@ -15,6 +14,7 @@ import Services from "@/components/Services";
 import GallerySection from "@/components/GallerySection";
 import ScheduleGrid from "@/components/ScheduleGrid";
 import HealthSection from "@/components/HealthSection";
+import PartnersSection from "@/components/PartnersSection";
 
 const Index = () => {
   // Enhanced animation effect for scroll reveal with staggered timing
@@ -54,6 +54,7 @@ const Index = () => {
         <ScheduleGrid />
         <Services />
         <HealthSection />
+        <PartnersSection />
         <CalendarSection />
         <AppSection />
         <Contact />
