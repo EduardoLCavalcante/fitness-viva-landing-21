@@ -143,7 +143,7 @@ const PartnersSection = () => {
               </p>
 
               <a
-                href="https://wa.me/5538999290681?text=Olá! Tenho interesse em ser parceiro da MaisVida Academia."
+                href="https://wa.me/558892918463?text=Olá! Tenho interesse em ser parceiro da MaisVida Academia."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-maisvida-green hover:bg-maisvida-green/90 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 hover:scale-105"

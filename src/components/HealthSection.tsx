@@ -74,7 +74,7 @@ const HealthSection = () => {
                 </p>
               </div>
               <a
-                href="https://wa.me/5538999290681"
+                href="https://wa.me/558892918463"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 bg-maisvida-green hover:bg-maisvida-green/90 text-white font-bold py-4 px-6 rounded-full transition-all duration-300 hover:scale-105 whitespace-nowrap shadow-lg shadow-maisvida-green/30"

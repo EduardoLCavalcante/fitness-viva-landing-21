@@ -68,7 +68,7 @@ const News2026 = () => {
           className="text-center mt-12"
         >
           <a
-            href="https://wa.me/5538999290681"
+            href="https://wa.me/558892918463"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-maisvida-green hover:bg-maisvida-green/90 text-white font-bold py-4 px-8 rounded-full transition-all duration-300 hover:scale-105 shadow-lg shadow-maisvida-green/30"

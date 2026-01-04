@@ -237,12 +237,12 @@ const ScheduleGrid = () => {
           className="text-center mt-10"
         >
           <a
-            href="https://wa.me/5538999290681"
+            href="https://wa.me/558892918463"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-transparent border-2 border-maisvida-green text-maisvida-green hover:bg-maisvida-green hover:text-white font-bold py-3 px-6 rounded-full transition-all duration-300"
           >
-            Agende sua Aula Experimental
+            Agende sua Matrícula Já
           </a>
         </motion.div>
       </div>
