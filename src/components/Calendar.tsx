@@ -11,7 +11,7 @@ const CalendarSectionComponent = () => {
 
 
 
-  
+
 
   // Fetch special dates from Supabase
   const { data: eventosEspeciais, isLoading } = useQuery({
@@ -21,12 +21,12 @@ const CalendarSectionComponent = () => {
         .from('special_dates')
         .select('*')
         .order('month');
-      
+
       if (error) {
         console.error('Error fetching special dates:', error);
         throw error;
       }
-      
+
       return data as SpecialDate[];
     }
   });
@@ -52,12 +52,12 @@ const CalendarSectionComponent = () => {
 
   const getEventosDoMes = () => {
     if (!eventosEspeciais) return [];
-    
+
     const mesAtual = getCurrentMonthString();
 
-    
+
     const filtered = eventosEspeciais
-      .filter(evento => evento.month === mesAtual)
+      .filter(evento => evento.month.startsWith(mesAtual))
       .sort((a, b) => {
         // Sort by id or any other criteria if needed
         return a.id - b.id;
@@ -105,11 +105,11 @@ const CalendarSectionComponent = () => {
     }
   }
 
-  
+
   const eventosDoMes = getEventosDoMes();
   const temEventos = eventosDoMes.length > 0;
 
-  
+
 
   // // Loading state
   // if (isLoading) {
@@ -174,9 +174,8 @@ const CalendarSectionComponent = () => {
                 {eventosDoMes.map((evento, index) => (
                   <div
                     key={evento.id}
-                    className={`p-4 border rounded-lg cursor-pointer transition-colors ${
-                      selectedEvent === index ? getCorPorTipo(evento.type) : "border-gray-700 hover:bg-gray-800"
-                    }`}
+                    className={`p-4 border rounded-lg cursor-pointer transition-colors ${selectedEvent === index ? getCorPorTipo(evento.type) : "border-gray-700 hover:bg-gray-800"
+                      }`}
                     onClick={() => setSelectedEvent(selectedEvent === index ? null : index)}
                   >
                     <div className="flex items-center justify-between">
