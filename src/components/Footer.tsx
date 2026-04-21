@@ -30,7 +30,7 @@ const Footer = () => {
             <div className="flex space-x-4">
             
               <a 
-              href="https://www.instagram.com/maisvida____________?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" 
+              href="https://www.instagram.com/maisvida____________/" 
               target="_blank"
               rel="noreferrer"
               className="bg-maisvida-green/10 hover:bg-maisvida-green/20 p-2 rounded-full transition-colors border border-maisvida-green/20">
